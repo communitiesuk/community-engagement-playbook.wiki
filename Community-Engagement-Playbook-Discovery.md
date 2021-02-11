@@ -34,7 +34,7 @@ Throughout the project there were 3 Show and Tells
 
 ## Prototype Link 
 
-Throughout the discovery 
+We designed two prototypes as part of the Discovery. The first was a Figma prototype that we used to test the format, taxonomy, information architecture and case study structure of the playbook. The second built on the insights from testing the Figma prototype and used the gov.uk prototype kit. This HTML prototype should be tested with users during the Alpha phase. 
 
 [View Prototypes](https://community-engagement-playbook.herokuapp.com)
 
