@@ -1,6 +1,14 @@
 # Introduction
 
-The aim of this Discovery was to explore what a playbook that helped local authorities carry out community engagement might be. Throughout COVID-19 local authorities have needed to find new and different ways to interact, consult and engage with citizens, and a playbook could capture and share these new practices so that local authorities can learn from each other.
+Throughout COVID-19 local authorities have needed to find new and different ways to interact, consult and engage with citizens. The Local Digital Collaboration Unit (LDCU) at the Ministry for Housing Communities and Local Government (MHCLG) commissioned a discovery around how a playbook could capture and share these new practices so that local authorities can learn from each other.
+
+The focus of this discovery was to: 
+
+1. Define the user needs councils have around community engagement that the playbook would address.
+1. Identify the local constraints that councils face when engaging with communities, and use these insights to build a taxonomy and case study structure.
+1. Create and test a prototype based on user insights to develop something tangible as a final output.
+
+
 
 ## Contents
 
@@ -12,19 +20,19 @@ The aim of this Discovery was to explore what a playbook that helped local autho
 
 ## Alpha brief
 
-A short document to provide clarity about what the product is, it's core elements and what needs to built on or tested.
+A summary of what the product is, it's core elements, and what needs to be built on or tested in the next phase.
 
 ## Discovery Summary
 
-Documenting the decisions made as part of the discovery phase and why we made them. 
+Documenting the process we took during the discovery, what decisions were made  as part of it, and why we made them.
 
 ## Roadmap
 
-Outcomes focussed goals for the future of the project.
+Outcomes-focused goals for next steps and the future of the project.
 
 ## Show and Tells
 
-Throughout the project there were 3 Show and Tells
+The slides and recordings of the project’s three show-and-tells. 
 
 ### Show and Tell 1
 
@@ -34,7 +42,7 @@ Throughout the project there were 3 Show and Tells
 
 ## Prototype Link 
 
-We designed two prototypes as part of the Discovery. The first was a Figma prototype that we used to test the format, taxonomy, information architecture and case study structure of the playbook. The second built on the insights from testing the Figma prototype and used the gov.uk prototype kit. This HTML prototype should be tested with users during the Alpha phase. 
+We designed two prototypes as part of the discovery. The first was a Figma prototype that we used to test the format, taxonomy, information architecture and case study structure of the playbook. The second built on the insights from testing the Figma prototype and used the GOV.UK prototype kit. This HTML prototype should be tested with users during the alpha phase.
 
 [View Prototypes](https://community-engagement-playbook.herokuapp.com)
 
