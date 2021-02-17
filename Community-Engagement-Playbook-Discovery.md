@@ -21,13 +21,19 @@ The focus of this discovery was to:
 
 A summary of what the product is, it's core elements, and what needs to be built on or tested in the next phase.
 
+[Open alpha brief](https://docs.google.com/document/d/1KnwwDatc1tbbNw4ehLJSq4BubnFeBl5Vk2j6MoXemV4/edit?usp=sharing)
+
 ## Discovery summary
 
 Documenting the process we took during the discovery, what decisions were made  as part of it, and why we made them.
 
+[Open discovery summary](https://docs.google.com/document/d/15EkzDfO_MmSBkycZ9aAZP0pi5_R7BPi8Y9ko-IMdwzY/edit?usp=sharing)
+
 ## Roadmap
 
 Outcomes-focused goals for next steps and the future of the project.
+
+[Open roadmap](https://docs.google.com/presentation/d/1Slyt7FAQJFY3wAC9_3MQRXKR0wh1dpb6wfcyPFXaR9g/edit?usp=sharing)
 
 ## Show and tells
 
@@ -35,9 +41,18 @@ The slides and recordings of the project’s three show-and-tells.
 
 ### Show and tell 1
 
+[Show and tell 1 speaker notes](https://drive.google.com/file/d/1fnWgNF9VJ3u-nGNbtZGSjZpvDpxSVD6G/view?usp=sharing)
+[Show and tell 1 presentation](https://drive.google.com/file/d/15YRSEMOAoMgG3jBCJSh6ncmv2AVwI_HO/view?usp=sharing)
+
 ### Show and tell 2
 
+[Show and tell 2 presentation](https://drive.google.com/file/d/1mOlHwP70egT7GX7cKdqRT1dMv_dRdD60/view?usp=sharing)
+[Show and tell 2 video](https://drive.google.com/file/d/1tJhefSLzyGV2IeLQKnE5vUSnauz2XdfO/view?usp=sharing)
+
 ### Show and tell 3
+
+[Show and tell 3 presentation](https://drive.google.com/file/d/1HLuebv-zJ1fNIDyqYkowXeFblhGPMXsB/view?usp=sharing)
+[Show and tell 3 video](https://drive.google.com/file/d/1wEM_d6GY8MdhDaSebiDy-PVVVriHMKhm/view?usp=sharing)
 
 ## Prototype link 
 
