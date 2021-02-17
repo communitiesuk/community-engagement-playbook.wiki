@@ -17,6 +17,12 @@ The focus of this discovery was to:
 * Show and tells
 * Prototype link
 
+## Project Overview
+
+A high level overview of the project, including key insights from the discovery summary and alpha brief.
+
+[Open project overview](https://docs.google.com/presentation/d/1PnPJaC0k40DDKnne0D9IdugDRxraNWdXY9Jk8i5WNpc/edit?usp=sharing)
+
 ## Alpha brief
 
 A summary of what the product is, it's core elements, and what needs to be built on or tested in the next phase.
@@ -25,7 +31,7 @@ A summary of what the product is, it's core elements, and what needs to be built
 
 ## Discovery summary
 
-Documenting the process we took during the discovery, what decisions were made  as part of it, and why we made them.
+Documenting the process we took during the discovery, what decisions were made as part of it, and why we made them.
 
 [Open discovery summary](https://docs.google.com/document/d/15EkzDfO_MmSBkycZ9aAZP0pi5_R7BPi8Y9ko-IMdwzY/edit?usp=sharing)
 
