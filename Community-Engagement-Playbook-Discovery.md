@@ -11,13 +11,14 @@ The focus of this discovery was to:
 
 ## Contents
 
+* Project overview
 * Alpha brief
 * Discovery summary
 * Roadmap
 * Show and tells
 * Prototype link
 
-## Project Overview
+## Project overview
 
 A high level overview of the project, including key insights from the discovery summary and alpha brief.
 
@@ -66,5 +67,5 @@ We designed two prototypes as part of the discovery. The first was a Figma proto
 
 [View Prototypes](https://community-engagement-playbook.herokuapp.com)
 
-* > Username: MHCLG
-* > Password: MHCLG
+* Username: MHCLG
+* Password: MHCLG
