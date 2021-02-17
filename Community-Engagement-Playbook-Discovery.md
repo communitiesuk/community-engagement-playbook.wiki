@@ -26,7 +26,7 @@ A high level overview of the project, including key insights from the discovery 
 
 ## Alpha brief
 
-A summary of what the product is, it's core elements, and what needs to be built on or tested in the next phase.
+A summary of what the product is, its core elements, and what needs to be built on or tested in the next phase.
 
 [Open alpha brief](https://docs.google.com/document/d/1KnwwDatc1tbbNw4ehLJSq4BubnFeBl5Vk2j6MoXemV4/edit?usp=sharing)
 
