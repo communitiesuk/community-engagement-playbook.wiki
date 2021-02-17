@@ -41,18 +41,18 @@ The slides and recordings of the project’s three show-and-tells.
 
 ### Show and tell 1
 
-[Show and tell 1 speaker notes](https://drive.google.com/file/d/1fnWgNF9VJ3u-nGNbtZGSjZpvDpxSVD6G/view?usp=sharing)
-[Show and tell 1 presentation](https://drive.google.com/file/d/15YRSEMOAoMgG3jBCJSh6ncmv2AVwI_HO/view?usp=sharing)
+* [Show and tell 1 speaker notes](https://drive.google.com/file/d/1fnWgNF9VJ3u-nGNbtZGSjZpvDpxSVD6G/view?usp=sharing)
+* [Show and tell 1 presentation](https://drive.google.com/file/d/15YRSEMOAoMgG3jBCJSh6ncmv2AVwI_HO/view?usp=sharing)
 
 ### Show and tell 2
 
-[Show and tell 2 presentation](https://drive.google.com/file/d/1mOlHwP70egT7GX7cKdqRT1dMv_dRdD60/view?usp=sharing)
-[Show and tell 2 video](https://drive.google.com/file/d/1tJhefSLzyGV2IeLQKnE5vUSnauz2XdfO/view?usp=sharing)
+* [Show and tell 2 presentation](https://drive.google.com/file/d/1mOlHwP70egT7GX7cKdqRT1dMv_dRdD60/view?usp=sharing)
+* [Show and tell 2 video](https://drive.google.com/file/d/1tJhefSLzyGV2IeLQKnE5vUSnauz2XdfO/view?usp=sharing)
 
 ### Show and tell 3
 
-[Show and tell 3 presentation](https://drive.google.com/file/d/1HLuebv-zJ1fNIDyqYkowXeFblhGPMXsB/view?usp=sharing)
-[Show and tell 3 video](https://drive.google.com/file/d/1wEM_d6GY8MdhDaSebiDy-PVVVriHMKhm/view?usp=sharing)
+* [Show and tell 3 presentation](https://drive.google.com/file/d/1HLuebv-zJ1fNIDyqYkowXeFblhGPMXsB/view?usp=sharing)
+* [Show and tell 3 video](https://drive.google.com/file/d/1wEM_d6GY8MdhDaSebiDy-PVVVriHMKhm/view?usp=sharing)
 
 ## Prototype link 
 
@@ -60,5 +60,5 @@ We designed two prototypes as part of the discovery. The first was a Figma proto
 
 [View Prototypes](https://community-engagement-playbook.herokuapp.com)
 
-> Username: MHCLG
-> Password: MHCLG
+* > Username: MHCLG
+* > Password: MHCLG
